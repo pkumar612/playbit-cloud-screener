@@ -82,7 +82,7 @@
       "last_alert_date": "2026-11-13"
     },
     "AGIO:weekly": {
-      "last_alert_date": "2026-10-23"
+      "last_alert_date": "2026-12-11"
     },
     "AGM:daily": {
       "last_alert_date": "2026-11-05"
@@ -109,7 +109,7 @@
       "last_alert_date": "2026-10-20"
     },
     "ALC:daily": {
-      "last_alert_date": "2026-11-10"
+      "last_alert_date": "2026-12-10"
     },
     "ALC:weekly": {
       "last_alert_date": "2026-11-06"
@@ -400,7 +400,7 @@
       "last_alert_date": "2026-11-27"
     },
     "BMY:daily": {
-      "last_alert_date": "2026-11-18"
+      "last_alert_date": "2026-12-10"
     },
     "BMY:weekly": {
       "last_alert_date": "2026-11-20"
@@ -451,7 +451,7 @@
       "last_alert_date": "2026-11-04"
     },
     "BTI:daily": {
-      "last_alert_date": "2026-11-18"
+      "last_alert_date": "2026-12-10"
     },
     "BTU:weekly": {
       "last_alert_date": "2026-09-25"
@@ -546,6 +546,9 @@
     "CHA:daily": {
       "last_alert_date": "2026-12-02"
     },
+    "CHE:weekly": {
+      "last_alert_date": "2026-12-11"
+    },
     "CHKP:daily": {
       "last_alert_date": "2026-10-22"
     },
@@ -605,6 +608,9 @@
     },
     "CNP:daily": {
       "last_alert_date": "2026-11-25"
+    },
+    "CNQ:daily": {
+      "last_alert_date": "2026-12-10"
     },
     "CNR:weekly": {
       "last_alert_date": "2026-11-06"
@@ -716,6 +722,9 @@
     },
     "CYTK:weekly": {
       "last_alert_date": "2026-11-06"
+    },
+    "D:daily": {
+      "last_alert_date": "2026-12-10"
     },
     "DAL:daily": {
       "last_alert_date": "2026-12-08"
@@ -855,6 +864,9 @@
     "ERIE:weekly": {
       "last_alert_date": "2026-11-06"
     },
+    "ES:daily": {
+      "last_alert_date": "2026-12-10"
+    },
     "ESNT:daily": {
       "last_alert_date": "2026-11-06"
     },
@@ -941,6 +953,9 @@
     },
     "FLEX:daily": {
       "last_alert_date": "2026-10-14"
+    },
+    "FMX:daily": {
+      "last_alert_date": "2026-12-10"
     },
     "FNB:daily": {
       "last_alert_date": "2026-11-05"
@@ -1063,7 +1078,7 @@
       "last_alert_date": "2026-10-02"
     },
     "GSK:daily": {
-      "last_alert_date": "2026-11-24"
+      "last_alert_date": "2026-12-10"
     },
     "GSK:weekly": {
       "last_alert_date": "2026-10-09"
@@ -1142,6 +1157,9 @@
     },
     "HSY:daily": {
       "last_alert_date": "2026-11-20"
+    },
+    "HTFL:daily": {
+      "last_alert_date": "2026-12-10"
     },
     "HUBB:daily": {
       "last_alert_date": "2026-10-02"
@@ -1318,7 +1336,7 @@
       "last_alert_date": "2026-11-19"
     },
     "KDP:weekly": {
-      "last_alert_date": "2026-10-16"
+      "last_alert_date": "2026-12-11"
     },
     "KEN:daily": {
       "last_alert_date": "2026-12-04"
@@ -1369,7 +1387,7 @@
       "last_alert_date": "2026-11-11"
     },
     "LB:daily": {
-      "last_alert_date": "2026-11-04"
+      "last_alert_date": "2026-12-10"
     },
     "LB:weekly": {
       "last_alert_date": "2026-11-06"
@@ -1629,6 +1647,9 @@
     "NHC:daily": {
       "last_alert_date": "2026-11-18"
     },
+    "NI:daily": {
+      "last_alert_date": "2026-12-10"
+    },
     "NICE:daily": {
       "last_alert_date": "2026-10-14"
     },
@@ -1758,6 +1779,9 @@
     "OTIS:daily": {
       "last_alert_date": "2026-10-22"
     },
+    "OVV:daily": {
+      "last_alert_date": "2026-12-10"
+    },
     "OXLCN:daily": {
       "last_alert_date": "2026-11-03"
     },
@@ -1837,7 +1861,7 @@
       "last_alert_date": "2026-10-22"
     },
     "PHG:weekly": {
-      "last_alert_date": "2026-10-30"
+      "last_alert_date": "2026-12-11"
     },
     "PHM:daily": {
       "last_alert_date": "2026-12-03"
@@ -1884,17 +1908,23 @@
     "POWL:daily": {
       "last_alert_date": "2026-10-02"
     },
+    "PPL:weekly": {
+      "last_alert_date": "2026-12-11"
+    },
     "PPLI:daily": {
       "last_alert_date": "2026-09-25"
     },
+    "PR:daily": {
+      "last_alert_date": "2026-12-10"
+    },
     "PRGO:daily": {
-      "last_alert_date": "2026-10-06"
+      "last_alert_date": "2026-12-10"
     },
     "PRI:daily": {
       "last_alert_date": "2026-11-19"
     },
     "PRMB:daily": {
-      "last_alert_date": "2026-11-18"
+      "last_alert_date": "2026-12-10"
     },
     "PRMB:weekly": {
       "last_alert_date": "2026-11-06"
@@ -2200,7 +2230,7 @@
       "last_alert_date": "2026-12-04"
     },
     "SRRK:daily": {
-      "last_alert_date": "2026-11-06"
+      "last_alert_date": "2026-12-10"
     },
     "SSB:daily": {
       "last_alert_date": "2026-11-18"
@@ -2431,7 +2461,7 @@
       "last_alert_date": "2026-10-02"
     },
     "ULS:daily": {
-      "last_alert_date": "2026-11-27"
+      "last_alert_date": "2026-12-10"
     },
     "UMBF:daily": {
       "last_alert_date": "2026-11-11"
@@ -2577,6 +2607,9 @@
     "WLYB:daily": {
       "last_alert_date": "2026-12-02"
     },
+    "WMB:daily": {
+      "last_alert_date": "2026-12-10"
+    },
     "WRBY:daily": {
       "last_alert_date": "2026-11-17"
     },
@@ -2600,6 +2633,9 @@
     },
     "WULF:daily": {
       "last_alert_date": "2026-09-21"
+    },
+    "XEL:daily": {
+      "last_alert_date": "2026-12-10"
     },
     "XENE:weekly": {
       "last_alert_date": "2026-11-13"
@@ -2635,9 +2671,9 @@
       "last_alert_date": "2026-11-13"
     }
   },
-  "last_run": "2026-12-10T09:55:17.031861+00:00",
+  "last_run": "2026-12-11T11:03:27.139946+00:00",
   "last_scan": {
-    "scanned": 777,
-    "skipped": 21
+    "scanned": 491,
+    "skipped": 14
   }
 }
